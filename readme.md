@@ -224,6 +224,7 @@ Find, enrich, and automate B2B outbound and cold-email outreach.
 
 - [Trayo](https://www.trayo.ai/) - AI-native GTM platform that detects buying signals (job changes, funding, hiring surges, M&A) across target accounts and prioritizes which accounts sales teams should work.
 - [MailVeri](https://mailveri.com/) - Bulk and real-time email verification that removes invalid, catch-all and disposable addresses before outbound sends; pay-as-you-go credits.
+- [MimikFlow](https://mimikflow.com/) - AI SDR for LinkedIn that finds B2B prospects from buying signals, sends personalized invitations and follow-ups, and books meetings.
 
 ## Contribute
 
