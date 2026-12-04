@@ -171,6 +171,7 @@ Create, edit, and distribute video content.
 - [Loom](https://www.loom.com/) - Video messaging for work.
 - [Animoto](https://animoto.com/) - Online video maker.
 - [Vimeo](https://vimeo.com/) - Video hosting, sharing, and marketing platform.
+- [Yovid](https://yovid.ai/) - AI video generator that turns text or images into short marketing videos, with several video models on one credit balance.
 
 ## Conversion Rate Optimization (CRO)
 
