@@ -151,6 +151,7 @@ Discover, manage, and analyze influencer marketing campaigns.
 - [Grin](https://grin.co/) - Influencer marketing software for direct-to-consumer brands.
 - [Traackr](https://www.traackr.com/) - Influencer relationship management platform.
 - [CreatorIQ](https://creatoriq.com/) - Enterprise influencer marketing platform.
+- [UGC Rates Calculator](https://ugcratescalculator.com/) - Free pricing calculator and 2026 rate benchmark for UGC video deliverables, usage rights, and whitelisting.
 
 ## Affiliate Marketing
 
