@@ -171,6 +171,7 @@ Create, edit, and distribute video content.
 - [Loom](https://www.loom.com/) - Video messaging for work.
 - [Animoto](https://animoto.com/) - Online video maker.
 - [Vimeo](https://vimeo.com/) - Video hosting, sharing, and marketing platform.
+- [iArt](https://www.iart.ai/) - Create motion graphics videos (logo animations, kinetic typography, explainers) from text prompts and refine them with chat edits.
 
 ## Conversion Rate Optimization (CRO)
 
