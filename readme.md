@@ -166,6 +166,7 @@ Manage and track affiliate marketing programs.
 - [Post Affiliate Pro](https://www.postaffiliatepro.com/) - Affiliate tracking software.
 - [Everflow](https://everflow.io/) - Partner marketing platform.
 - [FreshStore](https://www.freshstore.com/) - Affiliate site builder with AI-written product pages, buying guides and reviews.
+- [Clickwise Link](https://chromewebstore.google.com/detail/clickwise-link/oafhldekpbdlbpleijilbggdgembheii) - Chrome extension for Clickwise affiliates: see if the store you're on is in your programs, with your rate and codes, and copy your link. Links are affiliate links: Clickwise may earn a commission if you buy through them.
 
 ## Video Marketing
 
