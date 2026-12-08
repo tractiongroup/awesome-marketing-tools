@@ -161,6 +161,7 @@ Manage and track affiliate marketing programs.
 - [Refersion](https://www.refersion.com/) - Affiliate marketing and influencer management.
 - [Post Affiliate Pro](https://www.postaffiliatepro.com/) - Affiliate tracking software.
 - [Everflow](https://everflow.io/) - Partner marketing platform.
+- [Clickwise Link](https://chromewebstore.google.com/detail/clickwise-link/oafhldekpbdlbpleijilbggdgembheii) - Chrome extension for Clickwise affiliates: see if the store you're on is in your programs, with your rate and codes, and copy your link. Links are affiliate links: Clickwise may earn a commission if you buy through them.
 
 ## Video Marketing
 
