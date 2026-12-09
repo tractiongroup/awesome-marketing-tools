@@ -66,6 +66,7 @@ Manage and analyze social media presence across multiple platforms.
 - [SocialBu](https://socialbu.com/) - AI-powered social media management, scheduling, automation, and analytics across all major platforms.
 - [OpenPost](https://openpo.st/) - Self-hosted social media scheduling for humans and AI agents.
 - [Pingroupie](https://pingroupie.com/) - Pinterest group board directory with profile analytics and pin scheduling.
+- [Kreatix](https://kreatix.cc/) - Social media scheduler for many accounts, with its own caption and time per account, a REST API and an MCP server for AI agents.
 
 ## Analytics
 
