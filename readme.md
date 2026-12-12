@@ -53,6 +53,7 @@ Improve email conversion rates and automate email campaigns.
 - [Suplex](https://trysuplex.com/) - All-in-one cold email and lead generation platform.
 - [EmailUrgency](https://emailurgency.com/) - Dynamic countdown timers for email marketing campaigns.
 - [Heybounce](https://www.heybounce.io/) - Email verification service to reduce bounce rates.
+- [Mailtrap](https://mailtrap.io/) - Email campaigns, contacts, segments and automations, plus an email API and SMTP for transactional and bulk sending.
 
 ## Social Media Management
 
@@ -80,6 +81,7 @@ Analyze and visualize marketing data.
 - [FullSession](https://www.fullsession.io/) - Session replay and user behavior analytics for websites.
 - [Better Analyst](https://betteranalyst.com/) - AI data analyst that connects GA4, Sheets, SQL and BigQuery, answers questions in plain English with the SQL/Python shown, and builds dashboards and scheduled reports.
 - [Hitsteps](https://tagmanager.google.com/gallery/#/owners/Hitsteps/templates/GTM) - Real-time website analytics with heatmaps and session recording, installable from the Google Tag Manager gallery.
+- [Improvado](https://improvado.io/) - Paid marketing data platform that combines advertising, analytics and CRM data for warehouse and BI reporting.
 
 ## SEO
 
