@@ -101,7 +101,6 @@ Create, manage, and distribute content effectively.
 - [Grammarly](https://www.grammarly.com/) - Writing assistant and grammar checker.
 - [CoSchedule](https://coschedule.com/) - Marketing calendar and workflow management.
 - [Feedly](https://feedly.com/) - Content curation and RSS reader.
-- [FreshStore](https://www.freshstore.com/) - Affiliate site builder with AI-written product pages, buying guides and reviews.
 
 ## Customer Relationship Management (CRM)
 
@@ -162,6 +161,7 @@ Manage and track affiliate marketing programs.
 - [Refersion](https://www.refersion.com/) - Affiliate marketing and influencer management.
 - [Post Affiliate Pro](https://www.postaffiliatepro.com/) - Affiliate tracking software.
 - [Everflow](https://everflow.io/) - Partner marketing platform.
+- [FreshStore](https://www.freshstore.com/) - Affiliate site builder with AI-written product pages, buying guides and reviews.
 
 ## Video Marketing
 
