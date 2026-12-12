@@ -79,6 +79,7 @@ Analyze and visualize marketing data.
 - [Tableau](https://www.tableau.com/) - Data visualization and business intelligence.
 - [FullSession](https://www.fullsession.io/) - Session replay and user behavior analytics for websites.
 - [Better Analyst](https://betteranalyst.com/) - AI data analyst that connects GA4, Sheets, SQL and BigQuery, answers questions in plain English with the SQL/Python shown, and builds dashboards and scheduled reports.
+- [Improvado](https://improvado.io/) - Paid marketing data platform that combines advertising, analytics and CRM data for warehouse and BI reporting.
 
 ## SEO
 
