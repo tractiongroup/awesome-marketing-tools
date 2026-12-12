@@ -86,6 +86,7 @@ Optimize websites for search engines and improve organic traffic.
 
 - [Ahrefs](https://ahrefs.com/) - SEO tools and resources.
 - [SEMrush](https://www.semrush.com/) - All-in-one digital marketing toolkit.
+- [MandAPI GEO](https://geoseo.app/en) - Webpage technical SEO and AI search visibility (GEO) analyzer.
 - [Moz Pro](https://moz.com/products/pro) - SEO software and tools.
 - [Screaming Frog](https://www.screamingfrog.co.uk/seo-spider/) - Website crawler and SEO auditing tool.
 - [Yoast SEO](https://yoast.com/wordpress/plugins/seo/) - WordPress SEO plugin.
