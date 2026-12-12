@@ -165,6 +165,7 @@ Manage and track affiliate marketing programs.
 - [Refersion](https://www.refersion.com/) - Affiliate marketing and influencer management.
 - [Post Affiliate Pro](https://www.postaffiliatepro.com/) - Affiliate tracking software.
 - [Everflow](https://everflow.io/) - Partner marketing platform.
+- [FreshStore](https://www.freshstore.com/) - Affiliate site builder with AI-written product pages, buying guides and reviews.
 
 ## Video Marketing
 
