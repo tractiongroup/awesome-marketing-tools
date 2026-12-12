@@ -54,6 +54,7 @@ Improve email conversion rates and automate email campaigns.
 - [EmailUrgency](https://emailurgency.com/) - Dynamic countdown timers for email marketing campaigns.
 - [Heybounce](https://www.heybounce.io/) - Email verification service to reduce bounce rates.
 - [Poptin MCP](https://developers.poptin.com/docs/mcp) - Hosted connector for drafting email campaigns, reviewing campaign and popup performance, and building audience segments.
+- [Mailtrap](https://mailtrap.io/) - Email campaigns, contacts, segments and automations, plus an email API and SMTP for transactional and bulk sending.
 
 ## Social Media Management
 
@@ -80,6 +81,7 @@ Analyze and visualize marketing data.
 - [Tableau](https://www.tableau.com/) - Data visualization and business intelligence.
 - [FullSession](https://www.fullsession.io/) - Session replay and user behavior analytics for websites.
 - [Better Analyst](https://betteranalyst.com/) - AI data analyst that connects GA4, Sheets, SQL and BigQuery, answers questions in plain English with the SQL/Python shown, and builds dashboards and scheduled reports.
+- [Improvado](https://improvado.io/) - Paid marketing data platform that combines advertising, analytics and CRM data for warehouse and BI reporting.
 
 ## SEO
 
