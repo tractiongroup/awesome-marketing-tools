@@ -54,6 +54,7 @@ Improve email conversion rates and automate email campaigns.
 - [EmailUrgency](https://emailurgency.com/) - Dynamic countdown timers for email marketing campaigns.
 - [Heybounce](https://www.heybounce.io/) - Email verification service to reduce bounce rates.
 - [Mailtrap](https://mailtrap.io/) - Email campaigns, contacts, segments and automations, plus an email API and SMTP for transactional and bulk sending.
+- [Poptin](https://www.poptin.com/) - Email marketing automation and newsletters with exit-intent popups and contact forms.
 
 ## Social Media Management
 
