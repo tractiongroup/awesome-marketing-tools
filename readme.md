@@ -68,6 +68,7 @@ Manage and analyze social media presence across multiple platforms.
 - [SocialBu](https://socialbu.com/) - AI-powered social media management, scheduling, automation, and analytics across all major platforms.
 - [OpenPost](https://openpo.st/) - Self-hosted social media scheduling for humans and AI agents.
 - [Pingroupie](https://pingroupie.com/) - Pinterest group board directory with profile analytics and pin scheduling.
+- [SeedTopic](https://seedtopic.com/en/home) - Self-serve Reddit marketing platform with pre-post subreddit rule checks, logged-out visibility verification, and pay-as-you-go credits.
 
 ## Analytics
 
