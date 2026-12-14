@@ -69,6 +69,8 @@ Manage and analyze social media presence across multiple platforms.
 - [OpenPost](https://openpo.st/) - Self-hosted social media scheduling for humans and AI agents.
 - [Pingroupie](https://pingroupie.com/) - Pinterest group board directory with profile analytics and pin scheduling.
 
+- [Best IG Captions](https://bestigcaptions.com/) - Free Instagram caption library with caption, hashtag and font generators for creators and marketers.
+
 ## Analytics
 
 Analyze and visualize marketing data.
