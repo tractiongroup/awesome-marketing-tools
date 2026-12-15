@@ -135,6 +135,7 @@ Automate marketing processes and workflows.
 - [Ortto (formerly Autopilot)](https://ortto.com/) - Visual marketing automation software.
 - [Customer.io](https://customer.io/) - Automated messaging platform.
 - [AutoCust](https://www.autocust.it/) - AI-powered marketing automation platform with user behavior prediction and multichannel communication.
+- [Cotton](https://www.heycotton.app/for/digital-marketers) - Chrome extension that works in your own signed-in Chrome and does tasks on your sites, like collecting data into a sheet, while you still press the buttons that send, post, pay or delete.
 
 ## Tracking
 
