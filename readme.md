@@ -176,6 +176,7 @@ Create, edit, and distribute video content.
 - [Loom](https://www.loom.com/) - Video messaging for work.
 - [Animoto](https://animoto.com/) - Online video maker.
 - [Vimeo](https://vimeo.com/) - Video hosting, sharing, and marketing platform.
+- [Nolyn](https://www.nolyn.ai/ai-product-video-generator) - Creates short product ads from product photos and a reference video.
 
 ## Conversion Rate Optimization (CRO)
 
