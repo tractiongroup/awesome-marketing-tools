@@ -95,6 +95,7 @@ Optimize websites for search engines and improve organic traffic.
 - [Yoast SEO](https://yoast.com/wordpress/plugins/seo/) - WordPress SEO plugin.
 - [Screpy](https://screpy.com/) - AI SEO platform for technical audits, rank tracking, Core Web Vitals, uptime monitoring, and reports.
 - [Kafkai](https://kafkai.com/) - Competitive intelligence platform for tracking competitor rankings and keywords, finding content gaps, and generating SEO content.
+- [Cited SEO Cost Calculator](https://cited.io/tools/seo-cost-calculator) - Free calculator showing local search volume, what the clicks cost as Google ads, and what SEO and AEO cost for a business type in a town.
 
 ## Content Marketing
 
