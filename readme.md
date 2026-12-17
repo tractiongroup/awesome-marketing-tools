@@ -96,6 +96,8 @@ Optimize websites for search engines and improve organic traffic.
 - [Screpy](https://screpy.com/) - AI SEO platform for technical audits, rank tracking, Core Web Vitals, uptime monitoring, and reports.
 - [Kafkai](https://kafkai.com/) - Competitive intelligence platform for tracking competitor rankings and keywords, finding content gaps, and generating SEO content.
 
+- [TryToolz](https://trytoolz.com/) - Free browser-based SEO and marketing utility tools, including geo-tagging for local SEO, with no signup.
+
 ## Content Marketing
 
 Create, manage, and distribute content effectively.
