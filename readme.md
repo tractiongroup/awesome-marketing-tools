@@ -55,6 +55,7 @@ Improve email conversion rates and automate email campaigns.
 - [Heybounce](https://www.heybounce.io/) - Email verification service to reduce bounce rates.
 - [Mailtrap](https://mailtrap.io/) - Email campaigns, contacts, segments and automations, plus an email API and SMTP for transactional and bulk sending.
 - [Poptin](https://www.poptin.com/) - Email marketing automation and newsletters with exit-intent popups and contact forms.
+- [FirstSales](https://firstsales.io/) - Cold email platform that finds and verifies leads, drafts emails for review, and sends from unlimited mailboxes with warm-up.
 
 ## Social Media Management
 
