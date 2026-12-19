@@ -229,6 +229,7 @@ Find, enrich, and automate B2B outbound and cold-email outreach.
 
 - [Trayo](https://www.trayo.ai/) - AI-native GTM platform that detects buying signals (job changes, funding, hiring surges, M&A) across target accounts and prioritizes which accounts sales teams should work.
 - [MailVeri](https://mailveri.com/) - Bulk and real-time email verification that removes invalid, catch-all and disposable addresses before outbound sends; pay-as-you-go credits.
+- [Website Email Extractor](https://apify.com/tidytools/website-contact-extractor) - Extracts emails, phone numbers and social links from company websites or Google Maps results; $2 per 1,000 sites, nothing found is free.
 
 ## Contribute
 
