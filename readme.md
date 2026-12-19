@@ -145,6 +145,7 @@ Monitor and analyze user behavior and marketing performance.
 - [Heap](https://heap.io/) - Digital insights platform.
 - [Matomo (formerly Piwik)](https://matomo.org/) - Open-source web analytics platform.
 - [Plausible](https://plausible.io/) - Simple and privacy-friendly analytics.
+- [Pinloud UTM Builder](https://pinloud.com/en/tools/utm-builder/) - Free UTM link builder that flags tag mistakes which split analytics reports.
 
 ## Influencer Marketing
 
