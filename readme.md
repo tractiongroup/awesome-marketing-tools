@@ -135,6 +135,7 @@ Automate marketing processes and workflows.
 - [Ortto (formerly Autopilot)](https://ortto.com/) - Visual marketing automation software.
 - [Customer.io](https://customer.io/) - Automated messaging platform.
 - [AutoCust](https://www.autocust.it/) - AI-powered marketing automation platform with user behavior prediction and multichannel communication.
+- [Momentum AI Managed Agents](https://agents.needmomentum.com) - Managed 24/7 AI operators for lead response, qualification, booking, and CRM workflow automation with human oversight.
 
 ## Tracking
 
