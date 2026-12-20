@@ -135,6 +135,7 @@ Automate marketing processes and workflows.
 - [Ortto (formerly Autopilot)](https://ortto.com/) - Visual marketing automation software.
 - [Customer.io](https://customer.io/) - Automated messaging platform.
 - [AutoCust](https://www.autocust.it/) - AI-powered marketing automation platform with user behavior prediction and multichannel communication.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents, including searchable context from focused windows and calls via local audio transcription, stored on your computer by default. Useful for sales and go-to-market workflows.
 
 ## Tracking
 
