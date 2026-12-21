@@ -105,6 +105,7 @@ Create, manage, and distribute content effectively.
 - [Grammarly](https://www.grammarly.com/) - Writing assistant and grammar checker.
 - [CoSchedule](https://coschedule.com/) - Marketing calendar and workflow management.
 - [Feedly](https://feedly.com/) - Content curation and RSS reader.
+- [AppScreenshots](https://appscreenshots.net/) - Browser-based app store screenshot generator for iOS and Android with device mockups, custom captions and PNG export.
 
 ## Customer Relationship Management (CRM)
 
