@@ -155,6 +155,7 @@ Discover, manage, and analyze influencer marketing campaigns.
 - [Grin](https://grin.co/) - Influencer marketing software for direct-to-consumer brands.
 - [Traackr](https://www.traackr.com/) - Influencer relationship management platform.
 - [CreatorIQ](https://creatoriq.com/) - Enterprise influencer marketing platform.
+- [B2B Influencers](https://b2binfluencer.marketing/) - Directory of B2B creators, newsletters and podcasts with topics and sponsorship histories.
 
 ## Affiliate Marketing
 
