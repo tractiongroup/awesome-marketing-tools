@@ -61,6 +61,7 @@ Improve email conversion rates and automate email campaigns.
 Manage and analyze social media presence across multiple platforms.
 
 - [Hootsuite](https://hootsuite.com/) - Social media management, scheduling, and analytics.
+- [PostEverywhere](https://posteverywhere.ai/) - AI-powered social media scheduling and cross-posting platform for LinkedIn, X, Instagram, TikTok, YouTube, and Threads.
 - [Buffer](https://buffer.com/) - Social media management and scheduling.
 - [Sprout Social](https://sproutsocial.com/) - Social media management, analytics, and listening.
 - [Later](https://later.com/) - Visual social media planner and scheduler.
