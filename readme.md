@@ -135,6 +135,7 @@ Automate marketing processes and workflows.
 - [Ortto (formerly Autopilot)](https://ortto.com/) - Visual marketing automation software.
 - [Customer.io](https://customer.io/) - Automated messaging platform.
 - [AutoCust](https://www.autocust.it/) - AI-powered marketing automation platform with user behavior prediction and multichannel communication.
+- [Autotouch AI](https://www.autotouch.ai/) - AI-first B2B sales engagement platform with Research Tables, 5-provider verified email and mobile enrichment, multichannel sequences (email, LinkedIn, 6-line parallel & power dialer), Unified Inbox, 2-way Attio & HubSpot sync, and Connected Apps MCP.
 
 ## Tracking
 
