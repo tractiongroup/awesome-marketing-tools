@@ -34,6 +34,7 @@
 
 Improve and manage advertising campaigns across various platforms.
 
+- [AdPlus](https://adplus.com) - Plan, launch and optimise ad campaigns across 13 networks from one brief — with AI that writes the creative and an autopilot that tunes the spend.
 - [Bïrch (formerly Revealbot)](https://bir.ch/) - Automating Facebook, Instagram, and Google ads.
 - [Smartly.io](https://www.smartly.io/) - Automating and optimizing social media advertising.
 - [Optmyzr](https://www.optmyzr.com/) - Automating and managing Google Ads, Microsoft Ads, and Amazon Ads.
