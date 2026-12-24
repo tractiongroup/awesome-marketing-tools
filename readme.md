@@ -95,6 +95,7 @@ Optimize websites for search engines and improve organic traffic.
 - [Yoast SEO](https://yoast.com/wordpress/plugins/seo/) - WordPress SEO plugin.
 - [Screpy](https://screpy.com/) - AI SEO platform for technical audits, rank tracking, Core Web Vitals, uptime monitoring, and reports.
 - [Kafkai](https://kafkai.com/) - Competitive intelligence platform for tracking competitor rankings and keywords, finding content gaps, and generating SEO content.
+- [Am I the Answer](https://amitheanswer.com) - AI visibility audit tool that tests how ChatGPT, Perplexity, Google AI Overviews, and Claude mention and cite a business, with scored reports and fix lists.
 
 ## Content Marketing
 
