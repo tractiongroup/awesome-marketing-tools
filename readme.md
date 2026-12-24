@@ -39,6 +39,7 @@ Improve and manage advertising campaigns across various platforms.
 - [Optmyzr](https://www.optmyzr.com/) - Automating and managing Google Ads, Microsoft Ads, and Amazon Ads.
 - [WordStream](https://www.wordstream.com/) - PPC management and optimization for Google Ads, Facebook, and Bing.
 - [Adstudio](https://useadstudio.com/) - AI workspace for Google Ads, Meta Ads, and TikTok Ads with cross-platform reporting, an AI assistant, and a hosted MCP server.
+- [Eyepatch](https://eyepatchads.com/) - Free phone-first swipe file of static Meta ads from e-commerce brands, curated by creative strategists, with saved ads and notes.
 
 ## Email Marketing
 
