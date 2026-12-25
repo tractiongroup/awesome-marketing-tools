@@ -145,6 +145,7 @@ Monitor and analyze user behavior and marketing performance.
 - [Heap](https://heap.io/) - Digital insights platform.
 - [Matomo (formerly Piwik)](https://matomo.org/) - Open-source web analytics platform.
 - [Plausible](https://plausible.io/) - Simple and privacy-friendly analytics.
+- [DigiSkala UTM Campaign Link Builder](https://digiskala.com/utm-link-builder/) - Free browser-based builder for consistent UTM tracking links with channel presets and automatic lowercase naming.
 
 ## Influencer Marketing
 
