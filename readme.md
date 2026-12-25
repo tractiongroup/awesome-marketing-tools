@@ -176,6 +176,7 @@ Create, edit, and distribute video content.
 - [Loom](https://www.loom.com/) - Video messaging for work.
 - [Animoto](https://animoto.com/) - Online video maker.
 - [Vimeo](https://vimeo.com/) - Video hosting, sharing, and marketing platform.
+- [TextRemover.video](https://textremover.video/) - Browser-based AI tool that removes text, captions and hardcoded subtitles from videos.
 
 ## Conversion Rate Optimization (CRO)
 
