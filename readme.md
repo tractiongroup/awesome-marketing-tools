@@ -176,6 +176,7 @@ Create, edit, and distribute video content.
 - [Loom](https://www.loom.com/) - Video messaging for work.
 - [Animoto](https://animoto.com/) - Online video maker.
 - [Vimeo](https://vimeo.com/) - Video hosting, sharing, and marketing platform.
+- [Videofy](https://videofy.now/) - Turns one sentence into a short motion-graphics marketing video, with an API and MCP server.
 
 ## Conversion Rate Optimization (CRO)
 
