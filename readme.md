@@ -155,6 +155,7 @@ Discover, manage, and analyze influencer marketing campaigns.
 - [Grin](https://grin.co/) - Influencer marketing software for direct-to-consumer brands.
 - [Traackr](https://www.traackr.com/) - Influencer relationship management platform.
 - [CreatorIQ](https://creatoriq.com/) - Enterprise influencer marketing platform.
+- [Sponsor4Me](https://sponsor4me.app/) - AI-powered influencer and social account analytics platform for Instagram, TikTok, and YouTube.
 
 ## Affiliate Marketing
 
