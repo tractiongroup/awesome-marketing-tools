@@ -229,6 +229,8 @@ Find, enrich, and automate B2B outbound and cold-email outreach.
 
 - [Trayo](https://www.trayo.ai/) - AI-native GTM platform that detects buying signals (job changes, funding, hiring surges, M&A) across target accounts and prioritizes which accounts sales teams should work.
 - [MailVeri](https://mailveri.com/) - Bulk and real-time email verification that removes invalid, catch-all and disposable addresses before outbound sends; pay-as-you-go credits.
+- [DafTipul GTM & RAG Actors](https://github.com/omeir831/appify-gtm) - Pay-per-result Apify Actors and a hosted MCP endpoint that find Shopify and WooCommerce stores by niche and enrich B2B domain lists with public emails, email-domain checks and tech stack.
+
 
 ## Contribute
 
