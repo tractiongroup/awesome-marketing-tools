@@ -68,6 +68,7 @@ Manage and analyze social media presence across multiple platforms.
 - [SocialBu](https://socialbu.com/) - AI-powered social media management, scheduling, automation, and analytics across all major platforms.
 - [OpenPost](https://openpo.st/) - Self-hosted social media scheduling for humans and AI agents.
 - [Pingroupie](https://pingroupie.com/) - Pinterest group board directory with profile analytics and pin scheduling.
+- [Overdrive Lab Agent](https://overdrivelab.com/agents) - Draft, review, schedule, and publish social posts from a connected AI app.
 
 ## Analytics
 
