@@ -176,6 +176,7 @@ Create, edit, and distribute video content.
 - [Loom](https://www.loom.com/) - Video messaging for work.
 - [Animoto](https://animoto.com/) - Online video maker.
 - [Vimeo](https://vimeo.com/) - Video hosting, sharing, and marketing platform.
+- [Shorts Evolve](https://shortsevolve.com/) - 15-language 3D video business cards, a multilingual reply chat and 5-second 3D motion logos for field sales teams.
 
 ## Conversion Rate Optimization (CRO)
 
