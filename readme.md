@@ -40,6 +40,8 @@ Improve and manage advertising campaigns across various platforms.
 - [WordStream](https://www.wordstream.com/) - PPC management and optimization for Google Ads, Facebook, and Bing.
 - [Adstudio](https://useadstudio.com/) - AI workspace for Google Ads, Meta Ads, and TikTok Ads with cross-platform reporting, an AI assistant, and a hosted MCP server.
 
+- [ROAZ](https://roaz.app/) - Read-only Meta Ads and Google Ads analytics you can talk to in plain English, including a remote MCP server.
+
 ## Email Marketing
 
 Improve email conversion rates and automate email campaigns.
