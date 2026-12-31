@@ -69,6 +69,8 @@ Manage and analyze social media presence across multiple platforms.
 - [OpenPost](https://openpo.st/) - Self-hosted social media scheduling for humans and AI agents.
 - [Pingroupie](https://pingroupie.com/) - Pinterest group board directory with profile analytics and pin scheduling.
 
+- [Rookzo](https://rookzo.com) - SEO, social and ads in your AI client via MCP, with owner approval for actions. Free.
+
 ## Analytics
 
 Analyze and visualize marketing data.
