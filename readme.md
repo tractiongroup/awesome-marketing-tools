@@ -105,6 +105,7 @@ Create, manage, and distribute content effectively.
 - [Grammarly](https://www.grammarly.com/) - Writing assistant and grammar checker.
 - [CoSchedule](https://coschedule.com/) - Marketing calendar and workflow management.
 - [Feedly](https://feedly.com/) - Content curation and RSS reader.
+- [PicForge Social Media Image Sizes](https://getpicforge.com/social-media-image-sizes/?utm_source=github) - Size cheat sheet labeling official vs consensus specs, with in-browser batch export.
 
 ## Customer Relationship Management (CRM)
 
