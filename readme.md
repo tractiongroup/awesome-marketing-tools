@@ -197,6 +197,7 @@ Collect and analyze customer feedback to improve products and services.
 - [Typeform](https://www.typeform.com/) - Online form and survey builder.
 - [Qualtrics](https://www.qualtrics.com/) - Experience management platform.
 - [Feedier](https://feedier.com/) - Customer feedback management platform.
+- [Feedvote](https://feedvote.app) - Customer feedback boards, feature voting, public roadmaps, and changelogs with 2-way GitHub, Linear, and Jira sync.
 
 ## Marketing Project Management
 
