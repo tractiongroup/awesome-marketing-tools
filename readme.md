@@ -95,6 +95,7 @@ Optimize websites for search engines and improve organic traffic.
 - [Yoast SEO](https://yoast.com/wordpress/plugins/seo/) - WordPress SEO plugin.
 - [Screpy](https://screpy.com/) - AI SEO platform for technical audits, rank tracking, Core Web Vitals, uptime monitoring, and reports.
 - [Kafkai](https://kafkai.com/) - Competitive intelligence platform for tracking competitor rankings and keywords, finding content gaps, and generating SEO content.
+- [Free Sitemap Checker](https://sitemap.stunlist.com/) - Finds a website's XML sitemap and checks its URLs for broken pages, redirects, noindex tags, and canonical problems.
 
 ## Content Marketing
 
