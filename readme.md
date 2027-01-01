@@ -95,6 +95,7 @@ Optimize websites for search engines and improve organic traffic.
 - [Yoast SEO](https://yoast.com/wordpress/plugins/seo/) - WordPress SEO plugin.
 - [Screpy](https://screpy.com/) - AI SEO platform for technical audits, rank tracking, Core Web Vitals, uptime monitoring, and reports.
 - [Kafkai](https://kafkai.com/) - Competitive intelligence platform for tracking competitor rankings and keywords, finding content gaps, and generating SEO content.
+- [KYNO RankLens](https://kynoranklens.com/) - Free weekly dataset covering Google organic top 10, AI Overview citations, and buildable starter keywords across 28 English-language niches.
 
 ## Content Marketing
 
