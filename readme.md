@@ -166,6 +166,7 @@ Manage and track affiliate marketing programs.
 - [Post Affiliate Pro](https://www.postaffiliatepro.com/) - Affiliate tracking software.
 - [Everflow](https://everflow.io/) - Partner marketing platform.
 - [FreshStore](https://www.freshstore.com/) - Affiliate site builder with AI-written product pages, buying guides and reviews.
+- [TikTok Shop Fee Calculator](https://tiktok-shop-fee-calculator.pages.dev/) - Free, no-signup calculator for TikTok Shop referral fees and creator/affiliate commission per order, with payout and break-even price.
 
 ## Video Marketing
 
